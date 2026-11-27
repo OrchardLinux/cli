@@ -1,9 +1,11 @@
 # Orchard CLI
 
-> **Moved.** The CLI now lives in [OrchardLinux/orchard](https://github.com/OrchardLinux/orchard),
-> together with the hardware support, in `src/orchard/`. Its history, including every
-> commit of this repository, is preserved there. This repository is archived; its
-> releases stay available, and the instructions below install the released 0.1.10.
+> **Superseded.** The command line is now `orchard`, in
+> [OrchardLinux/tools](https://github.com/OrchardLinux/tools). Install it with
+> `curl -fsSL https://raw.githubusercontent.com/OrchardLinux/tools/main/install.sh | sh`.
+> This CLI first moved into [OrchardLinux/orchard](https://github.com/OrchardLinux/orchard)
+> (`src/orchard/`), where its history is preserved. This repository is archived; its
+> releases stay available, and the instructions below install the last one, 0.1.10.
 
 Host-side tools for installing, booting, and debugging Linux on supported Apple devices.
 
